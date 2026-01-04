@@ -1,0 +1,32 @@
+a{
+    text-decoration: none;
+  color:#4C4B4B ;
+}
+
+.buttom__dndk{
+  transition: transform 0.3s ease;
+}
+.buttom__dndk:hover {
+  transform: translateY(-5px);
+}
+ .box {
+            max-width: 600px;
+            margin: 40px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,.1);
+        }
+ #imgPreview {
+            width: 100%;
+            max-height: 250px;
+            object-fit: contain;
+            margin-top: 10px;
+            border: 1px dashed #ccc;
+        }
+
+  img.thumb {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+}
